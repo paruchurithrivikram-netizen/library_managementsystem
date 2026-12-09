@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | BookNest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">📚 BookNest</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="admin.html" class="active">Admin</a>
+        <a href="user.html">User</a>
+    </nav>
+</header>
+
+<section class="dashboard">
+    <span class="tag">ADMINISTRATION</span>
+    <h1>Admin Dashboard</h1>
+    <p>Manage your library collection and keep everything organized.</p>
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-card">
+            <div class="dashboard-icon">📚</div>
+            <h2>1,200</h2>
+            <p>Total Books</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="dashboard-icon">👥</div>
+            <h2>500</h2>
+            <p>Registered Users</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="dashboard-icon">📖</div>
+            <h2>85</h2>
+            <p>Books Issued</p>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="dashboard-icon">⏰</div>
+            <h2>12</h2>
+            <p>Pending Returns</p>
+        </div>
+
+    </div>
+
+    <div class="admin-panel">
+        <h2>Quick Management</h2>
+
+        <div class="admin-actions">
+            <a href="#" class="button">＋ Add New Book</a>
+            <a href="#" class="button secondary">Manage Books</a>
+            <a href="#" class="button secondary">Manage Users</a>
+        </div>
+
+        <p class="note">
+            These buttons are design examples. Database-based
+            management can be added using MongoDB and Mongoose.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 BookNest Library Management System</p>
+</footer>
+
+</body>
+</html>
